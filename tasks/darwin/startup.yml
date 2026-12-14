@@ -54,7 +54,9 @@
       ansible.builtin.slurp:
         src: "{{ jenkins_swarm_pid_file }}"
       register: service_pid_file
-      until: service_pid_file is succeeded
+      until:
+        - service_pid_file is succeeded
+        - service_pid_file.content != ""
       delay: 1
       retries: 10
 
