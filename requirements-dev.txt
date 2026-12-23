@@ -141,7 +141,7 @@ urllib3==2.8.0
     # via
     #   docker
     #   requests
-wcmatch==11.2
+wcmatch==13.0
     # via
     #   ansible-lint
     #   molecule
